@@ -1,27 +1,15 @@
-NAIMUL ISLAM MITHUN — PREMIUM PORTFOLIO
-======================================
+MITHUN — PORTFOLIO UPDATE
 
-FILES
-- index.html
-- assets/profile.webp
-- assets/Naimul_Islam_Mithun_CV.pdf
+Included:
+- Updated index.html with separate Download CV and View CV Online links.
+- Fixed the contact-section CV download path.
+- Added transparent "Live demo: deployment pending" labels to project cards.
+- Preserved the existing CV PDF, profile image and README.
 
-LOCAL PREVIEW
-Open index.html in a browser. Keep the assets folder beside index.html.
+Important:
+The uploaded ZIP contained the portfolio site and CV only. It did not contain the nine project source folders or deployed demo URLs. Therefore no project is falsely labelled as live. Upload the project repositories/source ZIPs to complete and deploy each project, then replace the pending labels with verified demo links.
 
-PUBLISH FREE WITH GITHUB PAGES
-1. Sign in to GitHub as codewithmithun.
-2. Create a PUBLIC repository named exactly: codewithmithun.github.io
-   (If that repository already exists, use it instead.)
-3. Upload index.html and the complete assets folder to the repository root.
-4. Commit the files.
-5. In Settings > Pages, select Deploy from a branch, choose main and /(root), then Save.
-6. Wait for GitHub Pages to deploy.
-
-EXPECTED WEBSITE ADDRESS
-https://codewithmithun.github.io/
-
-IMPORTANT
-The site uses the CV information supplied in the uploaded PDF. The CV lists undergraduate CGPA as 3.64/4.00.
-Research proposal is clearly labelled as in progress; it is not described as a completed publication.
-Project descriptions preserve the limitations stated in the CV.
+Deployment:
+1. Extract this ZIP.
+2. Upload the contents of codewithmithun.github.io-main/ to the root of the GitHub Pages repository.
+3. Keep Naimul_Islam_Mithun_CV.pdf beside index.html so both CV links work.
