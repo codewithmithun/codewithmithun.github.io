@@ -1,14 +1,18 @@
-MITHUN PORTFOLIO — PORTRAIT UPDATE
+# Mithun Premium Portfolio
 
-Files in this package:
-- index.html: updated 3D / AI hero section with your portrait and animated neural-network effects
-- profile-mithun.webp: optimized version of the portrait you supplied
+## Included
+- `index.html` — responsive deep-slate + teal portfolio.
+- `assets/pust-university-logo.jpg` — supplied PUST logo.
+- `assets/ice-department-logo.jpg` — supplied ICE department logo.
 
-To publish so every visitor can see it:
-1. Open https://github.com/codewithmithun/computer-vision-portfolio
-2. Upload/replace index.html in the repository root.
-3. Upload profile-mithun.webp into the same repository root (next to index.html).
-4. Commit the changes to the branch used by GitHub Pages (usually main).
-5. Wait for GitHub Pages to deploy, then refresh https://codewithmithun.github.io/.
+## Before publishing
+1. Put your existing profile portrait in `assets/` and name it `profile.jpg`.
+2. Put your latest CV PDF in `assets/` and name it `Mithun-CV.pdf`.
+3. Check the project repository links and replace them with individual project URLs if desired.
+4. Upload `index.html` and the `assets` folder to the root of your GitHub Pages repository.
 
-Keep the existing demos/ folder and Naimul_Islam_Mithun_CV.pdf in the repository; this update does not replace them.
+The Contact button opens two email choices using `mailto:`:
+- mithun.240629@s.pust.ac.bd
+- naimulslammithun381@gmail.com
+
+No email account credentials or mailbox connection are needed for `mailto:`; it opens the visitor's configured email app.
