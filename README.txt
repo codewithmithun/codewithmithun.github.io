@@ -1,15 +1,32 @@
-MITHUN — PORTFOLIO UPDATE
+MITHUN. — Premium Portfolio
 
-Included:
-- Updated index.html with separate Download CV and View CV Online links.
-- Fixed the contact-section CV download path.
-- Added transparent "Live demo: deployment pending" labels to project cards.
-- Preserved the existing CV PDF, profile image and README.
+Included
+- index.html: redesigned responsive portfolio
+- profile.webp: existing profile image
+- Naimul_Islam_Mithun_CV.pdf: downloadable/viewable CV
+- demos/: all 9 existing project demo/preview pages
 
-Important:
-The uploaded ZIP contained the portfolio site and CV only. It did not contain the nine project source folders or deployed demo URLs. Therefore no project is falsely labelled as live. Upload the project repositories/source ZIPs to complete and deploy each project, then replace the pending labels with verified demo links.
+Design and functionality
+- Midnight Navy + Electric Cyan visual theme
+- Optional Dark/Light theme toggle (preference saved in browser)
+- Responsive navigation and mobile layout
+- Three Featured Projects, plus six additional projects
+- Working project category filters
+- Source Code links to the existing GitHub project folders
+- Open Demo links to the included local demo/preview pages
+- CV download and online view links
+- SEO description and Open Graph metadata
+- Keyboard focus styles and reduced-motion support
 
-Deployment:
+Deploy to GitHub Pages
 1. Extract this ZIP.
-2. Upload the contents of codewithmithun.github.io-main/ to the root of the GitHub Pages repository.
-3. Keep Naimul_Islam_Mithun_CV.pdf beside index.html so both CV links work.
+2. Keep index.html, profile.webp, Naimul_Islam_Mithun_CV.pdf and the demos folder together.
+3. Upload/commit all files to the root of the repository that publishes https://codewithmithun.github.io/.
+4. In GitHub: Settings > Pages, confirm the correct branch and root folder are selected.
+5. Open the published site and hard-refresh it after deployment.
+
+Important
+- Project source links point to the existing repository paths.
+- The demo pages are the included project previews; Python/OpenCV projects are not represented as hosted production apps.
+- The NewsWave project description continues to disclose that it is not yet deployed or fully tested.
+- Update the CV PDF separately whenever your CV changes.
